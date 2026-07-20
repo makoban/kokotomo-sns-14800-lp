@@ -24,39 +24,15 @@ const LINE_URL = "https://lin.ee/rMvcur9";
 const sourceClips = [
   {
     label: "01",
-    title: "宝箱オープン",
-    src: "./assets/reel-source-treasure-web.mp4",
-    poster: "./assets/reel-source-treasure-poster.jpg",
+    title: "極上の肉盛り合わせ",
+    src: "./assets/reel-meat-source-01-v2.mp4",
+    poster: "./assets/reel-meat-source-01-v2-poster.jpg",
   },
   {
     label: "02",
-    title: "網焼き",
-    src: "./assets/reel-source-grill-web.mp4",
-    poster: "./assets/reel-source-grill-poster.jpg",
-  },
-  {
-    label: "03",
-    title: "肉寿司",
-    src: "./assets/reel-source-nikuzushi-web.mp4",
-    poster: "./assets/reel-source-nikuzushi-poster.jpg",
-  },
-  {
-    label: "04",
-    title: "木箱の肉",
-    src: "./assets/reel-source-woodbox-web.mp4",
-    poster: "./assets/reel-source-woodbox-poster.jpg",
-  },
-  {
-    label: "05",
-    title: "金粉の仕上げ",
-    src: "./assets/reel-source-gold-web.mp4",
-    poster: "./assets/reel-source-gold-poster.jpg",
-  },
-  {
-    label: "06",
-    title: "黒箱の演出",
-    src: "./assets/reel-source-blackbox-web.mp4",
-    poster: "./assets/reel-source-blackbox-poster.jpg",
+    title: "濃厚チーズリゾット",
+    src: "./assets/reel-meat-source-02-v2.mp4",
+    poster: "./assets/reel-meat-source-02-v2-poster.jpg",
   },
 ];
 
@@ -137,31 +113,28 @@ export function App() {
       <section className="hero section-shell" aria-labelledby="hero-title">
         <img
           className="hero__image"
-          src="./assets/hero-rich-multiclip.png"
-          alt="複数の店舗動画がAI編集で1本のInstagramリールになるイメージ"
+          src="./assets/hero-headline-integrated-v2.png"
+          alt="インスタ投稿をAIで自動化しませんか？ LINEで送るだけのココトモSNS。写真も動画も、編集から毎日投稿まで全部入り。"
           fetchPriority="high"
         />
+        <h1 id="hero-title" className="visually-hidden">
+          インスタ投稿をAIで自動化しませんか？ LINEで送るだけのココトモSNS
+        </h1>
         <div className="hero__content">
-          <p className="eyebrow">店舗向け Instagram 毎日投稿サービス</p>
-          <h1 id="hero-title">
-            投稿準備の<span>15時間</span>を、<br />
-            接客と売上の時間へ。
-          </h1>
-          <img
-            className="hero__lettering"
-            src="./assets/lettering-line-ai.png"
-            alt="LINEで送るだけ。あとはAI。毎日、Instagramへ。"
-          />
           <p className="hero__lead">
-            写真も複数の動画も、LINEへ送るだけ。AIが内容を見極め、100種のテンプレートから編集。音楽・テロップ・投稿文まで整えます。
+            <span className="keep">写真も複数の動画も、LINEへ送るだけ。</span>
+            <span className="keep">AIが内容を見極め、100種のテンプレートから編集。</span>
+            <span className="keep">音楽・テロップ・投稿文まで整えます。</span>
           </p>
           <div className="hero__quick-offer" aria-label="月額14,800円税込、1日1投稿、動画・画像加工込み">
             <span>月額</span>
             <strong>14,800<small>円（税込）</small></strong>
             <div><b>1日1投稿</b><b>動画・画像加工込み</b></div>
           </div>
-          <CtaButton />
-          <p className="hero__note">初期設定・テスト投稿もサポートします。</p>
+          <div className="hero__cta-block">
+            <CtaButton />
+            <p className="hero__note">初期設定・テスト投稿もサポートします。</p>
+          </div>
         </div>
       </section>
 
@@ -176,16 +149,17 @@ export function App() {
       <section className="problem section" aria-labelledby="problem-title">
         <div className="container problem__frame">
           <div className="problem__intro">
-            <p className="section-kicker">投稿のために、お店の時間を使わない。</p>
-            <h2 id="problem-title">30分の投稿準備を、<br /><em>毎日ゼロへ。</em></h2>
-            <p>撮影後に残る編集、文章、ハッシュタグ、投稿作業。ココトモSNSは、その“あと全部”を引き受けます。</p>
-          </div>
-          <div className="problem__equation" aria-label="30分かける30日で月15時間を削減">
-            <span>30<small>分</small></span>
-            <b>×</b>
-            <span>30<small>日</small></span>
-            <b>＝</b>
-            <strong>15<small>時間</small></strong>
+            <h2 id="problem-title" className="visually-hidden">投稿準備の15時間を、接客と売上の時間へ。</h2>
+            <img
+              className="problem__banner"
+              src="./assets/time-value-banner-v2.png"
+              alt="投稿準備の15時間を、接客と売上の時間へ。30分かける30日で月15時間。LINEに送ったあとの編集・文章・投稿をAIに任せる。"
+              loading="lazy"
+            />
+            <p>
+              <span className="keep">撮影後に残る編集、文章、ハッシュタグ、投稿作業。</span>
+              <span className="keep">ココトモSNSは、その“あと全部”を引き受けます。</span>
+            </p>
           </div>
           <div className="problem__lists">
             <article>
@@ -210,7 +184,7 @@ export function App() {
       <section id="flow" className="flow section" aria-labelledby="flow-title">
         <div className="container">
           <p className="section-kicker section-kicker--center">HOW IT WORKS</p>
-          <h2 id="flow-title" className="section-title">送信から投稿まで、<br /><em>たった3ステップ。</em></h2>
+          <h2 id="flow-title" className="section-title"><span className="phrase">送信から投稿まで、</span><span className="phrase"><em>たった3ステップ。</em></span></h2>
           <div className="steps">
             <article className="step-card">
               <span className="step-card__number">01</span>
@@ -248,17 +222,17 @@ export function App() {
       <section id="examples" className="examples section" aria-labelledby="examples-title">
         <div className="container">
           <p className="section-kicker section-kicker--gold section-kicker--center">REAL EDITING DEMO</p>
-          <h2 id="examples-title" className="visually-hidden">6本の素材から1本の完成リールへ</h2>
+          <h2 id="examples-title" className="visually-hidden">2本の料理動画から1本の完成リールへ</h2>
           <img
             className="examples__lettering"
-            src="./assets/lettering-six-to-one.png"
-            alt="6本の素材から、1本の完成リールへ。AIが見どころを選び、音楽とテロップで編集。"
+            src="./assets/lettering-two-to-one-v2.png"
+            alt="2本の料理動画から、1本の完成リールへ。AIが見どころをつなぎ、音楽とテロップを追加。"
             loading="lazy"
           />
           <div className="demo-meta" aria-label="編集デモ情報">
-            <span>2026.7.17 投稿デモ素材</span>
-            <strong>6 CLIPS</strong>
-            <strong>14 SEC</strong>
+            <span>Instagram実投稿デモ素材</span>
+            <strong>2 CLIPS</strong>
+            <strong>8 SEC</strong>
             <strong>9:16 REEL</strong>
           </div>
 
@@ -266,7 +240,7 @@ export function App() {
             <div className="source-console">
               <div className="demo-heading">
                 <span>INPUT</span>
-                <div><strong>送られた6本の素材</strong><small>サムネイルを選ぶと元動画を確認できます</small></div>
+                <div><strong>送られた2本の料理動画</strong><small>サムネイルを選ぶと元動画を確認できます</small></div>
               </div>
               <div className="source-console__body">
                 <figure className="source-player">
@@ -314,14 +288,14 @@ export function App() {
               </div>
               <div className="final-reel__phone">
                 <video
-                  src="./assets/reel-demo-final-20260717-web.mp4"
-                  poster="./assets/reel-final-poster.jpg"
+                  src="./assets/reel-meat-final-v2.mp4"
+                  poster="./assets/reel-meat-final-v2-poster.jpg"
                   controls
                   playsInline
                   preload="metadata"
                 />
               </div>
-              <figcaption>複数素材を、世界観のある14秒の縦型リールへ。</figcaption>
+              <figcaption>肉盛り合わせとチーズリゾットの2本を、8秒の縦型リールへ。</figcaption>
             </figure>
           </div>
 
@@ -337,7 +311,7 @@ export function App() {
         <div className="container industries__grid">
           <div className="industries__copy">
             <p className="section-kicker">FOR LOCAL BUSINESS</p>
-            <h2 id="industries-title">お店の空気まで、<br /><em>投稿にする。</em></h2>
+            <h2 id="industries-title"><span className="phrase">お店の空気まで、</span><span className="phrase"><em>投稿にする。</em></span></h2>
             <p>料理の湯気、施術の丁寧さ、スタッフの笑顔。業種ごとの“伝わる見せ方”をAIが選びます。</p>
             <div className="industry-labels" aria-label="対象業種">
               <span>カフェ・飲食店</span>
@@ -356,7 +330,7 @@ export function App() {
         <div className="container price__frame">
           <div className="price__visual">
             <p className="section-kicker section-kicker--gold">ALL-IN-ONE PLAN</p>
-            <h2 id="price-title">毎日投稿に必要なもの、<br /><em>すべて込み。</em></h2>
+            <h2 id="price-title"><span className="phrase">毎日投稿に必要なもの、</span><span className="phrase"><em>すべて込み。</em></span></h2>
             <img
               src="./assets/price-plaque-14800.png"
               alt="月額14,800円税込、1日1投稿、動画・画像加工込み"
@@ -382,7 +356,7 @@ export function App() {
       <section className="onboarding section" aria-labelledby="onboarding-title">
         <div className="container">
           <p className="section-kicker section-kicker--center">START SUPPORT</p>
-          <h2 id="onboarding-title" className="section-title">初めてでも、<br /><em>3ステップで運用開始。</em></h2>
+          <h2 id="onboarding-title" className="section-title"><span className="phrase">初めてでも、</span><span className="phrase"><em>3ステップで運用開始。</em></span></h2>
           <div className="onboarding__steps">
             <article><span>01</span><FaWandMagicSparkles aria-hidden="true" /><h3>初期設定サポート</h3><p>アカウントと投稿方針を一緒に確認します。</p></article>
             <article><span>02</span><FaCirclePlay aria-hidden="true" /><h3>テスト投稿</h3><p>実際の素材で仕上がりと流れを確認します。</p></article>
@@ -395,7 +369,7 @@ export function App() {
         <div className="container faq__inner">
           <div>
             <p className="section-kicker">FAQ</p>
-            <h2 id="faq-title">始める前の疑問に、<br /><em>お答えします。</em></h2>
+            <h2 id="faq-title"><span className="phrase">始める前の疑問に、</span><span className="phrase"><em>お答えします。</em></span></h2>
           </div>
           <div className="faq__list">
             {faqs.map(([question, answer]) => (
@@ -412,7 +386,7 @@ export function App() {
         <img src="./assets/hero-rich-multiclip.png" alt="" loading="lazy" />
         <div className="final-cta__panel">
           <p className="section-kicker section-kicker--gold">KOKOTOMO SNS</p>
-          <h2 id="final-title">SNS担当を雇う前に、<br /><em>AIに任せてみませんか。</em></h2>
+          <h2 id="final-title"><span className="phrase">SNS担当を雇う前に、</span><span className="phrase"><em>AIに任せてみませんか。</em></span></h2>
           <p>動画も画像も全部入り。月額14,800円で、Instagramを毎日の集客資産へ。</p>
           <CtaButton light />
         </div>
