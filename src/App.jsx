@@ -6,7 +6,6 @@ import {
   FaCheck,
   FaCirclePlay,
   FaClock,
-  FaComments,
   FaHashtag,
   FaImage,
   FaInstagram,
@@ -83,11 +82,11 @@ function CtaButton({ compact = false, light = false }) {
 function Brand() {
   return (
     <a className="brand" href="#top" aria-label="ココトモSNS トップへ">
-      <span className="brand__mark"><FaComments aria-hidden="true" /></span>
-      <span>
-        <strong>ココトモSNS</strong>
-        <small>株式会社バンテックス</small>
-      </span>
+      <img
+        className="brand__logo"
+        src="./assets/brand/kokotomo-sns-logo-v1.png"
+        alt="ココトモSNS"
+      />
     </a>
   );
 }
@@ -111,12 +110,15 @@ export function App() {
       </header>
 
       <section className="hero section-shell" aria-labelledby="hero-title">
-        <img
-          className="hero__image"
-          src="./assets/hero-headline-integrated-v2.png"
-          alt="インスタ投稿をAIで自動化しませんか？ LINEで送るだけのココトモSNS。写真も動画も、編集から毎日投稿まで全部入り。"
-          fetchPriority="high"
-        />
+        <picture className="hero__picture">
+          <source media="(max-width: 700px)" srcSet="./assets/hero-brand-mobile-v3.png" />
+          <img
+            className="hero__image"
+            src="./assets/hero-brand-desktop-v3.png"
+            alt="インスタ投稿をAIで自動化しませんか？ LINEで送るだけのココトモSNS。写真も動画も、編集から毎日投稿まで全部入り。"
+            fetchPriority="high"
+          />
+        </picture>
         <h1 id="hero-title" className="visually-hidden">
           インスタ投稿をAIで自動化しませんか？ LINEで送るだけのココトモSNS
         </h1>
@@ -385,8 +387,13 @@ export function App() {
       <section className="final-cta section-shell" aria-labelledby="final-title">
         <img src="./assets/hero-rich-multiclip.png" alt="" loading="lazy" />
         <div className="final-cta__panel">
-          <p className="section-kicker section-kicker--gold">KOKOTOMO SNS</p>
-          <h2 id="final-title"><span className="phrase">SNS担当を雇う前に、</span><span className="phrase"><em>AIに任せてみませんか。</em></span></h2>
+          <img
+            className="final-cta__lettering"
+            src="./assets/final-cta-lettering-v2.png"
+            alt=""
+            loading="lazy"
+          />
+          <h2 id="final-title" className="visually-hidden">SNS担当を雇う前に、AIに任せてみませんか。</h2>
           <p>動画も画像も全部入り。月額14,800円で、Instagramを毎日の集客資産へ。</p>
           <CtaButton light />
         </div>

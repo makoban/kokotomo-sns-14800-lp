@@ -8,6 +8,12 @@
 - 動画・画像加工込み
 - 月額14,800円（税込）
 
+## ロゴ統一版
+
+- `public/assets/brand/kokotomo-sns-logo-v1.png`: gpt-image2生成の透過横組みロゴ
+- `public/assets/hero-brand-desktop-v3.png`: gpt-image2生成のデスクトップヒーロー
+- `public/assets/hero-brand-mobile-v3.png`: A5チラシと連動したモバイルヒーロー
+
 ## 公開URL
 
 https://makoban.github.io/kokotomo-sns-14800-lp/
